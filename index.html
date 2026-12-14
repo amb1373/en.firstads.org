@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>FirstAds | Premier Google Ads & Performance PPC Agency Dubai, UAE</title>
+  <meta name="description" content="FirstAds is a Premier Google Ads Agency in Dubai, UAE. We deliver data-driven PPC, YouTube, Social Media & Performance Max campaigns with proven high ROAS." />
+  <meta name="keywords" content="Google Ads Agency Dubai, PPC Agency UAE, Performance Marketing Dubai, Google Premier Partner UAE, Performance Max Agency, YouTube Ads Dubai, Real Estate Marketing Dubai" />
+  <link rel="canonical" href="https://en.firstads.org/" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="FirstAds | Premier Google Ads & Performance PPC Agency Dubai" />
+  <meta property="og:description" content="Scale your business with high-ROAS PPC, Google Search, Performance Max, and Social Ads managed by Premier Google Partners in Dubai, UAE." />
+  <meta property="og:image" content="https://en.firstads.org/images/og-home.png" />
+  <meta property="og:url" content="https://en.firstads.org/" />
+  <meta property="og:type" content="website" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="FirstAds | Google Ads & Performance PPC Agency Dubai" />
+  <meta name="twitter:description" content="Premier Google Partner agency delivering high-ROI PPC, Search, Display & Social ad campaigns." />
+  <meta name="twitter:image" content="https://en.firstads.org/images/og-home.png" />
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://en.firstads.org/#organization",
+        "name": "FirstAds",
+        "url": "https://en.firstads.org/",
+        "logo": "https://en.firstads.org/images/alireza.png",
+        "description": "Premier Google Partner and Performance Marketing Agency specializing in Search, Display, Social & PMax campaigns.",
+        "telephone": "+971506061662",
+        "email": "marketing@firstads.org",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Dubai",
+          "addressCountry": "AE"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/firstads",
+          "https://www.facebook.com/firstads"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://en.firstads.org/#website",
+        "url": "https://en.firstads.org/",
+        "name": "FirstAds Digital Marketing",
+        "publisher": { "@id": "https://en.firstads.org/#organization" }
+      },
+      {
+        "@type": "AggregateRating",
+        "itemReviewed": { "@id": "https://en.firstads.org/#organization" },
+        "ratingValue": "4.9",
+        "reviewCount": "154",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why choose FirstAds for Google Ads management in Dubai?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As a Google Premier Partner in the UAE, FirstAds combines AI-powered bid management, GA4 tracking, and localized Arabic/English PPC strategy to deliver measurable high ROAS."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What ad platforms does FirstAds manage?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We manage Google Search, Display, YouTube, Performance Max, Shopping, LinkedIn, Meta (Facebook & Instagram), App Installs, and specialized Web3/Real Estate campaigns."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Standalone Responsive CSS Fallbacks & Custom Utility System -->
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    html, body {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+      font-family: 'Open Sans', sans-serif;
+      background-color: #f9fafb;
+      color: #1f2937;
+    }
+    img, video, svg {
+      max-width: 100%;
+      height: auto;
+    }
+    h1, h2, h3, .section-title {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+    h4, h5, h6 {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+    }
+    .btn-gradient {
+      background: linear-gradient(90deg, #2563eb, #3b82f6);
+      color: #ffffff;
+      transition: all 0.3s ease;
+    }
+    .btn-gradient:hover {
+      background: linear-gradient(90deg, #1e40af, #2563eb);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(37, 99, 235, 0.3);
+    }
+    .section-title {
+      font-size: clamp(1.6rem, 4vw, 2.5rem);
+      position: relative;
+      margin-bottom: 1rem;
+    }
+    .section-title::after {
+      content: '';
+      display: block;
+      width: 4rem;
+      height: 4px;
+      background: #3b82f6;
+      margin-top: 0.75rem;
+      border-radius: 2px;
+    }
+
+    /* Mobile Responsive Navigation Drawer Fix */
+    @media (max-width: 767px) {
+      #nav-menu {
+        position: fixed;
+        top: 68px;
+        left: 0;
+        right: 0;
+        background: rgba(255, 255, 255, 0.98);
+        backdrop-filter: blur(12px);
+        padding: 1.5rem;
+        max-height: calc(100vh - 68px);
+        overflow-y: auto;
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        border-bottom-left-radius: 1rem;
+        border-bottom-right-radius: 1rem;
+        z-index: 50;
+      }
+      #nav-menu.hidden {
+        display: none !important;
+      }
+      .grid {
+        display: grid;
+      }
+      .grid-cols-1, .sm\:grid-cols-2, .sm\:grid-cols-3, .md\:grid-cols-2, .lg\:grid-cols-3, .lg\:grid-cols-4 {
+        grid-template-columns: 1fr !important;
+      }
+      .divide-y > :not([hidden]) ~ :not([hidden]) {
+        border-top-width: 1px;
+        border-left-width: 0px;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .md\:grid-cols-2 { grid-template-columns: repeat(2, 1fr) !important; }
+      .md\:flex { display: flex !important; }
+      .md\:hidden { display: none !important; }
+      .md\:static { position: static !important; }
+    }
+    @media (min-width: 1024px) {
+      .lg\:grid-cols-3 { grid-template-columns: repeat(3, 1fr) !important; }
+      .lg\:grid-cols-4 { grid-template-columns: repeat(4, 1fr) !important; }
+    }
+    input, select, textarea, button {
+      touch-action: manipulation;
+    }
+    input, select, textarea {
+      font-size: 16px !important;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+<!-- Fixed Navigation Header -->
+<header class="fixed inset-x-0 top-0 bg-white/90 backdrop-blur-md z-50 shadow-sm border-b border-gray-100 h-16 sm:h-20 flex items-center">
+  <div class="max-w-7xl mx-auto w-full flex items-center justify-between px-4 sm:px-6 lg:px-8">
+    <a href="index.html" class="flex items-center space-x-3">
+      <img src="./images/alireza.png" alt="FirstAds Logo - Google Partner Agency" class="h-9 sm:h-10 w-auto"> 
+      <span class="text-xl sm:text-2xl font-extrabold text-blue-600 tracking-tight">FirstAds</span>
+    </a>
+
+    <!-- Mobile Menu Toggle Button -->
+    <button id="menu-btn" class="md:hidden p-2 rounded-lg text-gray-700 hover:bg-gray-100 focus:outline-none" aria-label="Toggle Navigation Menu">
+      <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+
+    <!-- Nav Menu -->
+    <nav id="nav-menu" class="hidden md:flex md:flex-row md:items-center md:space-x-8">
+      <a href="index.html" class="block font-semibold text-blue-600 py-1">Home</a>
+      <a href="about.html" class="block text-gray-700 hover:text-blue-600 transition py-1">About Us</a>
+      <a href="contact.html" class="block text-gray-700 hover:text-blue-600 transition py-1">Contact</a>
+      
+      <!-- Services Desktop Dropdown -->
+      <div class="hidden md:block relative">
+        <button id="services-btn" class="flex items-center text-gray-700 hover:text-blue-600 font-medium focus:outline-none transition py-1">
+          Services 
+          <svg id="services-icon" class="w-4 h-4 ml-1 transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        <div id="services-menu" class="hidden absolute right-0 mt-3 w-64 bg-white rounded-xl shadow-2xl border border-gray-100 p-3 py-2 z-50">
+            <a href="./search-ads.html" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded-lg transition">Google Search Ads</a>
+            <a href="./display-ads.html" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded-lg transition">Google Display Ads</a>
+            <a href="./demand-gen.html" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded-lg transition">Google Demand Gen Ads</a>
+            <a href="./yt-ads.html" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded-lg transition">Google YouTube Ads</a>
+            <a href="./linkdin.html" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded-lg transition">LinkedIn Ads</a>
+            <a href="./nasb-app.html" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded-lg transition">App Install Campaigns</a>
+            <a href="./facebook.html" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded-lg transition">Facebook & Instagram Ads</a>
+            <a href="./pmax.html" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded-lg transition">Performance Max Ads</a>
+            <a href="./shopping-ads.html" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded-lg transition">Shopping Ads</a>
+            <a href="./clinical.html" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded-lg transition">Clinical & Beauty Ads</a>
+            <a href="./crypto.html" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded-lg transition">Crypto & Web3 Marketing</a>
+            <a href="./realstate.html" class="block px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded-lg transition">Dubai Real Estate Ads</a>
+            <a href="./tax-free-marketing.html" class="block px-4 py-2.5 text-sm text-blue-600 font-semibold hover:bg-blue-50 rounded-lg transition">Marketing for Tax-Free Retail</a>
+        </div>
+      </div>
+
+      <!-- Mobile Services List -->
+      <div class="md:hidden border-t border-gray-100 pt-4 mt-2">
+        <span class="block font-semibold text-xs uppercase tracking-wider text-gray-400 mb-2 px-1">Services & Solutions</span>
+        <div class="grid grid-cols-1 gap-1">
+            <a href="./search-ads.html" class="block py-2 px-3 text-sm text-gray-700 hover:bg-blue-50 rounded-lg">Google Search Ads</a>
+            <a href="./display-ads.html" class="block py-2 px-3 text-sm text-gray-700 hover:bg-blue-50 rounded-lg">Google Display Ads</a>
+            <a href="./demand-gen.html" class="block py-2 px-3 text-sm text-gray-700 hover:bg-blue-50 rounded-lg">Google Demand Gen Ads</a>
+            <a href="./yt-ads.html" class="block py-2 px-3 text-sm text-gray-700 hover:bg-blue-50 rounded-lg">Google YouTube Ads</a>
+            <a href="./linkdin.html" class="block py-2 px-3 text-sm text-gray-700 hover:bg-blue-50 rounded-lg">LinkedIn Ads</a>
+            <a href="./nasb-app.html" class="block py-2 px-3 text-sm text-gray-700 hover:bg-blue-50 rounded-lg">App Install Campaigns</a>
+            <a href="./facebook.html" class="block py-2 px-3 text-sm text-gray-700 hover:bg-blue-50 rounded-lg">Facebook & Instagram Ads</a>
+            <a href="./pmax.html" class="block py-2 px-3 text-sm text-gray-700 hover:bg-blue-50 rounded-lg">Performance Max Ads</a>
+            <a href="./shopping-ads.html" class="block py-2 px-3 text-sm text-gray-700 hover:bg-blue-50 rounded-lg">Shopping Ads</a>
+            <a href="./clinical.html" class="block py-2 px-3 text-sm text-gray-700 hover:bg-blue-50 rounded-lg">Clinical & Beauty Ads</a>
+            <a href="./crypto.html" class="block py-2 px-3 text-sm text-gray-700 hover:bg-blue-50 rounded-lg">Crypto & Web3 Marketing</a>
+            <a href="./realstate.html" class="block py-2 px-3 text-sm text-gray-700 hover:bg-blue-50 rounded-lg">Dubai Real Estate Ads</a>
+            <a href="./tax-free-marketing.html" class="block py-2 px-3 text-sm font-semibold text-blue-600 hover:bg-blue-50 rounded-lg">Marketing for Tax-Free Retail</a>
+        </div>
+      </div>
+
+      <a href="contact.html" class="mt-4 md:mt-0 inline-block btn-gradient text-sm font-semibold rounded-full px-6 py-2.5 text-center shadow-md">Get Free Audit</a>
+    </nav>
+  </div>
+</header>
+
+<main class="pt-20 sm:pt-24 flex-1">
+
+  <!-- Hero Section -->
+  <section class="bg-white py-12 sm:py-20 md:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center">
+      <div class="text-center md:text-left">
+        <span class="inline-flex items-center px-3.5 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-blue-50 text-blue-700 mb-4 border border-blue-100">
+          Google Premier Partner Agency UAE
+        </span>
+        <h1 class="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight leading-tight mb-4 sm:mb-6">
+          Maximize Your ROAS with Premier Google Ads Experts
+        </h1>
+        <p class="text-sm sm:text-base lg:text-lg text-gray-600 mb-6 sm:mb-8 leading-relaxed">
+          FirstAds engineers data-driven Google PPC, Performance Max, and Social ad campaigns trusted by leading UAE enterprises to convert high-intent clicks into profitable customers.
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center md:justify-start gap-3 sm:gap-4">
+          <a href="contact.html" class="btn-gradient text-sm sm:text-base font-semibold rounded-full px-6 sm:px-8 py-3.5 sm:py-4 text-center shadow-lg">
+            Schedule Free Strategy Audit
+          </a>
+          <a href="#services" class="inline-flex items-center justify-center text-sm sm:text-base font-semibold rounded-full px-6 sm:px-8 py-3.5 sm:py-4 text-gray-700 bg-gray-100 hover:bg-gray-200 transition">
+            Explore PPC Services
+          </a>
+        </div>
+        <div class="mt-6 sm:mt-8 flex flex-wrap items-center justify-center md:justify-start gap-3 sm:gap-6 text-xs sm:text-sm text-gray-500">
+          <span class="flex items-center"><svg class="w-4 h-4 text-yellow-400 mr-1" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg> 4.9 Star Partner</span>
+          <span>• 2,000+ Campaigns</span>
+          <span>• GA4 & CAPI Certified</span>
+        </div>
+      </div>
+
+      <div class="relative mt-4 md:mt-0">
+        <div class="absolute -inset-2 bg-gradient-to-r from-blue-600 to-indigo-500 rounded-2xl blur-lg opacity-20"></div>
+        <img src="./images/powerbi-dashboard.jpg" 
+             alt="FirstAds Analytics Dashboard - Performance PPC Management UAE" 
+             class="relative rounded-2xl shadow-2xl w-full h-auto object-cover border border-gray-100">
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Metrics Counter Section -->
+  <section class="py-12 sm:py-16 bg-gray-50 border-y border-gray-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white shadow-xl rounded-2xl p-6 sm:p-12 border border-gray-100">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-8 text-center divide-y sm:divide-y-0 sm:divide-x divide-gray-100">
+          <div class="pt-4 sm:pt-0">
+            <div class="text-3xl sm:text-5xl font-extrabold text-blue-600 metric" data-target="2000">2000+</div>
+            <div class="text-xs sm:text-sm font-semibold text-gray-500 mt-2 uppercase tracking-wider">Campaigns Optimized</div>
+          </div>
+          <div class="pt-4 sm:pt-0">
+            <div class="text-3xl sm:text-5xl font-extrabold text-blue-600 metric" data-target="1500">1500+</div>
+            <div class="text-xs sm:text-sm font-semibold text-gray-500 mt-2 uppercase tracking-wider">Global & UAE Clients</div>
+          </div>
+          <div class="pt-4 sm:pt-0">
+            <div class="text-3xl sm:text-5xl font-extrabold text-blue-600 metric" data-target="250">250%</div>
+            <div class="text-xs sm:text-sm font-semibold text-gray-500 mt-2 uppercase tracking-wider">Average ROI Increase</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>  
+
+  <!-- Full Services Solutions Suite Grid -->
+  <section id="services" class="py-14 sm:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-16">
+        <span class="text-blue-600 font-semibold uppercase tracking-wider text-xs">Complete PPC & Growth Suite</span>
+        <h2 class="section-title mx-auto text-gray-900 mt-2">End-to-End Paid Media Solutions</h2>
+        <p class="text-gray-600 mt-3 text-sm sm:text-base">From targeted search intent to multi-channel Performance Max and social funnels, we optimize every dirham spent.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+        <!-- Service Card 1 -->
+        <a href="search-ads.html" class="p-6 sm:p-8 bg-gray-50 rounded-2xl border border-gray-100 hover:border-blue-200 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 group">
+          <div class="w-12 sm:w-14 h-12 sm:h-14 rounded-xl bg-blue-100 text-blue-600 flex items-center justify-center mb-5 group-hover:bg-blue-600 group-hover:text-white transition">
+            <svg class="w-6 sm:w-7 h-6 sm:h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          </div>
+          <h3 class="text-lg sm:text-xl font-bold text-gray-900 mb-2">Google Search Ads</h3>
+          <p class="text-gray-600 text-xs sm:text-sm leading-relaxed mb-4">Capture high-intent buyers searching for your exact services on Google Search with engineered keyword clusters.</p>
+          <span class="text-blue-600 font-semibold text-xs sm:text-sm flex items-center group-hover:underline">Explore Search Ads <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg></span>
+        </a>
+
+        <!-- Service Card 2 -->
+        <a href="display-ads.html" class="p-6 sm:p-8 bg-gray-50 rounded-2xl border border-gray-100 hover:border-blue-200 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 group">
+          <div class="w-12 sm:w-14 h-12 sm:h-14 rounded-xl bg-blue-100 text-blue-600 flex items-center justify-center mb-5 group-hover:bg-blue-600 group-hover:text-white transition">
+            <svg class="w-6 sm:w-7 h-6 sm:h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+          </div>
+          <h3 class="text-lg sm:text-xl font-bold text-gray-900 mb-2">Google Display Ads</h3>
+          <p class="text-gray-600 text-xs sm:text-sm leading-relaxed mb-4">Build high-impact visual awareness across 3 million+ premium websites with targeted banner retargeting.</p>
+          <span class="text-blue-600 font-semibold text-xs sm:text-sm flex items-center group-hover:underline">Explore Display Ads <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg></span>
+        </a>
+
+        <!-- Service Card 3 -->
+        <a href="pmax.html" class="p-6 sm:p-8 bg-gray-50 rounded-2xl border border-gray-100 hover:border-blue-200 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 group">
+          <div class="w-12 sm:w-14 h-12 sm:h-14 rounded-xl bg-blue-100 text-blue-600 flex items-center justify-center mb-5 group-hover:bg-blue-600 group-hover:text-white transition">
+            <svg class="w-6 sm:w-7 h-6 sm:h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h3 class="text-lg sm:text-xl font-bold text-gray-900 mb-2">Performance Max (PMax)</h3>
+          <p class="text-gray-600 text-xs sm:text-sm leading-relaxed mb-4">Leverage Google AI across Search, YouTube, Gmail, Maps, and Discover in one synchronized campaign.</p>
+          <span class="text-blue-600 font-semibold text-xs sm:text-sm flex items-center group-hover:underline">Explore PMax Ads <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg></span>
+        </a>
+
+        <!-- Service Card 4 -->
+        <a href="yt-ads.html" class="p-6 sm:p-8 bg-gray-50 rounded-2xl border border-gray-100 hover:border-blue-200 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 group">
+          <div class="w-12 sm:w-14 h-12 sm:h-14 rounded-xl bg-blue-100 text-blue-600 flex items-center justify-center mb-5 group-hover:bg-blue-600 group-hover:text-white transition">
+            <svg class="w-6 sm:w-7 h-6 sm:h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 class="text-lg sm:text-xl font-bold text-gray-900 mb-2">YouTube Video Ads</h3>
+          <p class="text-gray-600 text-xs sm:text-sm leading-relaxed mb-4">Captivate engaged viewers with skippable in-stream hooks and high-converting Video Action campaigns.</p>
+          <span class="text-blue-600 font-semibold text-xs sm:text-sm flex items-center group-hover:underline">Explore YouTube Ads <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg></span>
+        </a>
+
+        <!-- Service Card 5 -->
+        <a href="linkdin.html" class="p-6 sm:p-8 bg-gray-50 rounded-2xl border border-gray-100 hover:border-blue-200 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 group">
+          <div class="w-12 sm:w-14 h-12 sm:h-14 rounded-xl bg-blue-100 text-blue-600 flex items-center justify-center mb-5 group-hover:bg-blue-600 group-hover:text-white transition">
+            <svg class="w-6 sm:w-7 h-6 sm:h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+          </div>
+          <h3 class="text-lg sm:text-xl font-bold text-gray-900 mb-2">LinkedIn B2B Ads</h3>
+          <p class="text-gray-600 text-xs sm:text-sm leading-relaxed mb-4">Target verified C-suite executives, VP decision makers, and target accounts across UAE and GCC.</p>
+          <span class="text-blue-600 font-semibold text-xs sm:text-sm flex items-center group-hover:underline">Explore LinkedIn Ads <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg></span>
+        </a>
+
+        <!-- Service Card 6 -->
+        <a href="tax-free-marketing.html" class="p-6 sm:p-8 bg-gray-50 rounded-2xl border border-blue-200 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 group bg-gradient-to-br from-blue-50/50 to-white">
+          <div class="w-12 sm:w-14 h-12 sm:h-14 rounded-xl bg-blue-600 text-white flex items-center justify-center mb-5 shadow-md">
+            <svg class="w-6 sm:w-7 h-6 sm:h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 class="text-lg sm:text-xl font-bold text-gray-900 mb-2">Tax-Free Retail Marketing</h3>
+          <p class="text-gray-600 text-xs sm:text-sm leading-relaxed mb-4">Reinvest UAE corporate tax savings into aggressive PPC scaling and duty-free tourist shopping funnels.</p>
+          <span class="text-blue-600 font-semibold text-xs sm:text-sm flex items-center group-hover:underline">Explore Tax-Free Solutions <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why FirstAds Trust Features -->
+  <section class="py-14 sm:py-20 bg-gray-50 border-t border-gray-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+        <h2 class="section-title mx-auto">Why Leading UAE Brands Partner with FirstAds</h2>
+        <p class="text-gray-600 mt-3 text-sm sm:text-base">We go beyond surface-level clicks, combining proprietary AI algorithms with certified local human expertise.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-10">
+        <div class="flex items-start space-x-4 sm:space-x-5 p-6 bg-white rounded-2xl shadow-sm border border-gray-100">
+          <div class="flex-shrink-0 w-10 sm:w-12 h-10 sm:h-12 rounded-xl bg-blue-100 text-blue-600 flex items-center justify-center">
+            <svg class="w-5 sm:w-6 h-5 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <div>
+            <h3 class="text-base sm:text-lg font-bold text-gray-900 mb-1">Google Premier Partner Status</h3>
+            <p class="text-gray-600 text-xs sm:text-sm leading-relaxed">Top 3% agency tier access in UAE, providing beta feature access, direct Google executive support, and fast account resolution.</p>
+          </div>
+        </div>
+
+        <div class="flex items-start space-x-4 sm:space-x-5 p-6 bg-white rounded-2xl shadow-sm border border-gray-100">
+          <div class="flex-shrink-0 w-10 sm:w-12 h-10 sm:h-12 rounded-xl bg-blue-100 text-blue-600 flex items-center justify-center">
+            <svg class="w-5 sm:w-6 h-5 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+          </div>
+          <div>
+            <h3 class="text-base sm:text-lg font-bold text-gray-900 mb-1">Full-Funnel Conversion API Tracking</h3>
+            <p class="text-gray-600 text-xs sm:text-sm leading-relaxed">Server-to-server CAPI and GA4 setup to guarantee 100% conversion attribution accuracy despite iOS privacy updates.</p>
+          </div>
+        </div>
+
+        <div class="flex items-start space-x-4 sm:space-x-5 p-6 bg-white rounded-2xl shadow-sm border border-gray-100">
+          <div class="flex-shrink-0 w-10 sm:w-12 h-10 sm:h-12 rounded-xl bg-blue-100 text-blue-600 flex items-center justify-center">
+            <svg class="w-5 sm:w-6 h-5 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <div>
+            <h3 class="text-base sm:text-lg font-bold text-gray-900 mb-1">Strict ROI & Margin Protection</h3>
+            <p class="text-gray-600 text-xs sm:text-sm leading-relaxed">We structure negative keyword lists and Smart Bidding limits to ensure every dollar invested generates profitable net revenue.</p>
+          </div>
+        </div>
+
+        <div class="flex items-start space-x-4 sm:space-x-5 p-6 bg-white rounded-2xl shadow-sm border border-gray-100">
+          <div class="flex-shrink-0 w-10 sm:w-12 h-10 sm:h-12 rounded-xl bg-blue-100 text-blue-600 flex items-center justify-center">
+            <svg class="w-5 sm:w-6 h-5 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          </div>
+          <div>
+            <h3 class="text-base sm:text-lg font-bold text-gray-900 mb-1">Dedicated Account Strategist</h3>
+            <p class="text-gray-600 text-xs sm:text-sm leading-relaxed">Direct WhatsApp group and weekly strategy calls with senior PPC managers in Dubai—no automated chatbots or delay.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Frequently Asked Questions -->
+  <section class="py-14 sm:py-20 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10 sm:mb-12">
+        <h2 class="section-title mx-auto">Frequently Asked Questions</h2>
+        <p class="text-gray-600 mt-3 text-sm sm:text-base">Answers to common questions about partnering with FirstAds PPC Agency.</p>
+      </div>
+
+      <div class="space-y-3 sm:space-y-4">
+        <details class="bg-gray-50 p-5 sm:p-6 rounded-2xl border border-gray-100 group">
+          <summary class="font-bold text-gray-900 text-base sm:text-lg cursor-pointer flex justify-between items-center">
+            Why choose FirstAds as your Google Ads agency in Dubai?
+            <span class="group-open:rotate-45 transform transition-transform text-blue-600 text-xl sm:text-2xl font-bold ml-2">+</span>
+          </summary>
+          <p class="mt-3 sm:mt-4 text-gray-600 text-xs sm:text-sm leading-relaxed">
+            FirstAds is a Google Premier Partner agency based in Dubai. We combine deep knowledge of the Middle East & GCC markets with advanced server-side CAPI tracking, AI bidding models, and customized multi-lingual ad copy (Arabic & English).
+          </p>
+        </details>
+
+        <details class="bg-gray-50 p-5 sm:p-6 rounded-2xl border border-gray-100 group">
+          <summary class="font-bold text-gray-900 text-base sm:text-lg cursor-pointer flex justify-between items-center">
+            How long before we see results from Google Ads campaigns?
+            <span class="group-open:rotate-45 transform transition-transform text-blue-600 text-xl sm:text-2xl font-bold ml-2">+</span>
+          </summary>
+          <p class="mt-3 sm:mt-4 text-gray-600 text-xs sm:text-sm leading-relaxed">
+            Search and Shopping campaigns generate immediate traffic and conversions within the first 24-48 hours. Campaign optimization and Smart Bidding algorithms typically reach peak ROAS efficiency within 14-30 days.
+          </p>
+        </details>
+
+        <details class="bg-gray-50 p-5 sm:p-6 rounded-2xl border border-gray-100 group">
+          <summary class="font-bold text-gray-900 text-base sm:text-lg cursor-pointer flex justify-between items-center">
+            Do you manage existing Google Ads accounts or create new ones?
+            <span class="group-open:rotate-45 transform transition-transform text-blue-600 text-xl sm:text-2xl font-bold ml-2">+</span>
+          </summary>
+          <p class="mt-3 sm:mt-4 text-gray-600 text-xs sm:text-sm leading-relaxed">
+            We work with both! We can perform a comprehensive audit and rebuild of your existing account to eliminate ad waste, or set up a brand new structure optimized from day one.
+          </p>
+        </details>
+
+        <details class="bg-gray-50 p-5 sm:p-6 rounded-2xl border border-gray-100 group">
+          <summary class="font-bold text-gray-900 text-base sm:text-lg cursor-pointer flex justify-between items-center">
+            What is the minimum budget required to start?
+            <span class="group-open:rotate-45 transform transition-transform text-blue-600 text-xl sm:text-2xl font-bold ml-2">+</span>
+          </summary>
+          <p class="mt-3 sm:mt-4 text-gray-600 text-xs sm:text-sm leading-relaxed">
+            We tailor ad strategy for mid-sized to enterprise clients across UAE and internationally. During your free initial consultation, we recommend optimal budget thresholds based on industry CPC benchmarks.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="bg-blue-600 py-12 sm:py-16">
+    <div class="max-w-5xl mx-auto text-center px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl sm:text-4xl font-extrabold text-white">Ready to Scale Your Paid Media ROI?</h2>
+      <p class="text-blue-100 mt-3 sm:mt-4 text-sm sm:text-lg max-w-2xl mx-auto">Get a free, zero-obligation Google Ads audit and competitor benchmark analysis from our Dubai media team.</p>
+      <div class="mt-6 sm:mt-8 flex flex-col sm:flex-row justify-center gap-3 sm:gap-4">
+        <a href="contact.html" class="inline-block bg-white text-blue-600 font-bold rounded-full px-8 sm:px-10 py-3.5 sm:py-4 shadow-xl hover:bg-gray-100 transition-all text-sm sm:text-base">
+          Claim Your Free Audit
+        </a>
+        <a href="tel:+971506061662" class="inline-flex items-center justify-center border-2 border-white text-white font-bold rounded-full px-6 sm:px-8 py-3.5 sm:py-4 hover:bg-blue-700 transition text-sm sm:text-base">
+          Call +971 50 606 1662
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="bg-gray-900 text-gray-300 border-t border-gray-800">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10">
+    <div>
+      <a href="index.html" class="flex items-center space-x-2 mb-4">
+        <img src="./images/alireza.png" alt="FirstAds Logo" class="h-8 w-auto">
+        <span class="text-xl sm:text-2xl font-extrabold text-white">FirstAds</span>
+      </a>
+      <p class="text-xs sm:text-sm text-gray-400 leading-relaxed mb-6">
+        Premier Google Partner agency specializing in high-ROAS Search, Display, Social & Performance Max campaigns across UAE & GCC.
+      </p>
+      <img src="./images/google-partner-seeklogo.png" alt="Google Premier Partner Logo" class="w-28 sm:w-32">
+    </div>
+
+    <div>
+      <h4 class="font-bold text-white mb-4 text-sm sm:text-base">Quick Links</h4>
+      <ul class="space-y-2.5 text-xs sm:text-sm">
+        <li><a href="index.html" class="text-gray-400 hover:text-white transition">Home</a></li>
+        <li><a href="about.html" class="text-gray-400 hover:text-white transition">About FirstAds</a></li>
+        <li><a href="contact.html" class="text-gray-400 hover:text-white transition">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 class="font-bold text-white mb-4 text-sm sm:text-base">Core Services</h4>
+      <ul class="space-y-2.5 text-xs sm:text-sm">
+        <li><a href="search-ads.html" class="text-gray-400 hover:text-white transition">Google Search Ads</a></li>
+        <li><a href="pmax.html" class="text-gray-400 hover:text-white transition">Performance Max Ads</a></li>
+        <li><a href="yt-ads.html" class="text-gray-400 hover:text-white transition">YouTube Ads</a></li>
+        <li><a href="facebook.html" class="text-gray-400 hover:text-white transition">Facebook & Instagram Ads</a></li>
+        <li><a href="tax-free-marketing.html" class="text-gray-400 hover:text-white transition">Tax-Free Retail Marketing</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 class="font-bold text-white mb-4 text-sm sm:text-base">Dubai Headquarters</h4>
+      <ul class="space-y-3 text-xs sm:text-sm">
+        <li class="flex items-center"><svg class="w-5 h-5 mr-3 text-blue-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg><a href="mailto:marketing@firstads.org" class="text-gray-400 hover:text-white transition">marketing@firstads.org</a></li>
+        <li class="flex items-center"><svg class="w-5 h-5 mr-3 text-blue-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg><a href="tel:+971506061662" class="text-gray-400 hover:text-white transition">+971 50 606 1662</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="border-t border-gray-800 py-6 text-center text-xs text-gray-500">
+    © 2025 FirstAds Digital Marketing Agency. All rights reserved.
+  </div>
+</footer>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    // Mobile Drawer Toggle
+    const menuBtn = document.getElementById('menu-btn');
+    const navMenu = document.getElementById('nav-menu');
+    if (menuBtn && navMenu) {
+      menuBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        navMenu.classList.toggle('hidden');
+      });
+    }
+
+    // Desktop Services Dropdown Toggle
+    const servicesBtn = document.getElementById('services-btn');
+    const servicesMenu = document.getElementById('services-menu');
+    const servicesIcon = document.getElementById('services-icon');
+    if (servicesBtn && servicesMenu) {
+      servicesBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        servicesMenu.classList.toggle('hidden');
+        if (servicesIcon) servicesIcon.classList.toggle('rotate-180');
+      });
+    }
+
+    document.addEventListener('click', (e) => {
+      if (servicesMenu && !servicesMenu.classList.contains('hidden') && !servicesBtn.contains(e.target)) {
+        servicesMenu.classList.add('hidden');
+        if (servicesIcon) servicesIcon.classList.remove('rotate-180');
+      }
+    });
+
+    // Metric Count-up Animation
+    document.querySelectorAll('.metric').forEach(el => {
+      const target = parseInt(el.dataset.target, 10);
+      if (isNaN(target)) return;
+      let count = 0;
+      const step = Math.ceil(target / 40);
+      const timer = setInterval(() => {
+        count += step;
+        if (count >= target) {
+          count = target;
+          clearInterval(timer);
+        }
+        el.innerText = count + (el.dataset.target.includes('%') ? '%' : '+');
+      }, 30);
+    });
+  });
+</script>
+</body>
+</html>

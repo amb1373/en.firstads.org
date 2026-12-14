@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FirstAds · Page Not Found</title>
+  <meta name="description" content="FirstAds: the page you're looking for cannot be found. Navigate back to our homepage or explore popular services." />
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Utility tweaks */
+    body { font-family: Inter, sans-serif; background: #f9fafb; color: #1f2937; }
+    .btn-primary {
+      @apply bg-blue-600 text-white font-semibold rounded-full px-6 py-3 shadow hover:bg-blue-700 transition;
+    }
+    .link-card { @apply bg-white rounded-lg shadow p-6 hover:shadow-xl transition; }
+  </style>
+</head>
+<body class="flex flex-col min-h-screen">
+
+  <!-- NAVBAR -->
+  <header class="fixed inset-x-0 top-0 bg-white/90 backdrop-blur-sm z-50">
+    <div class="max-w-6xl mx-auto flex items-center justify-between p-4">
+      <a href="index.html" class="text-2xl font-bold text-blue-600">FirstAds</a>
+      <nav class="hidden md:flex space-x-8">
+        <a href="index.html" class="text-gray-700 hover:text-blue-600">Home</a>
+        <a href="services.html" class="text-gray-700 hover:text-blue-600">Services</a>
+        <a href="contact.html" class="text-gray-700 hover:text-blue-600">Contact</a>
+      </nav>
+      <button id="menu-btn" class="md:hidden p-2 text-gray-700">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="pt-20 flex-1">
+
+    <!-- FULL-BLEED HERO -->
+    <section class="relative flex items-center justify-center text-center bg-gradient-to-r from-blue-100 to-blue-50 h-[60vh]">
+      <div class="relative z-10 max-w-2xl px-4">
+        <h1 class="text-6xl font-extrabold mb-4">404</h1>
+        <p class="text-xl text-gray-700 mb-6">Oops! We can’t find the page you’re looking for.</p>
+        <a href="index.html" class="btn-primary">Back to Home</a>
+      </div>
+      <!-- subtle decorative circles -->
+      <div class="absolute top-0 left-1/4 w-96 h-96 bg-white opacity-20 rounded-full animate-pulse"></div>
+      <div class="absolute bottom-0 right-1/4 w-72 h-72 bg-white opacity-20 rounded-full animate-pulse"></div>
+    </section>
+
+
+    <!-- POPULAR LINKS -->
+    <section class="py-16 bg-gray-50">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-3xl font-bold mb-8 text-center">You might want to try</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <a href="services.html" class="link-card block">
+            <h3 class="font-semibold text-lg mb-2">Our Services</h3>
+            <p class="text-gray-600">Explore all our Google Ads solutions and find the right fit for your business.</p>
+          </a>
+          <a href="display-ads.html" class="link-card block">
+            <h3 class="font-semibold text-lg mb-2">Display Ads Experts</h3>
+            <p class="text-gray-600">Learn how we create visually stunning campaigns to boost brand awareness.</p>
+          </a>
+          <a href="shopping-ads.html" class="link-card block">
+            <h3 class="font-semibold text-lg mb-2">Shopping Ads Solutions</h3>
+            <p class="text-gray-600">Drive product sales with our high-performance Shopping campaigns.</p>
+          </a>
+          <a href="contact.html" class="link-card block">
+            <h3 class="font-semibold text-lg mb-2">Get in Touch</h3>
+            <p class="text-gray-600">Have questions? Book a free strategy call with our Google Ads specialists.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+<footer class="bg-gray-800 text-gray-300">
+  <div class="max-w-6xl mx-auto px-6 py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+    
+    <div>
+      <h4 class="text-xl font-semibold text-white mb-2">FirstAds</h4>
+      <p class="text-sm text-gray-400">Partnering for your digital growth with data-driven PPC across Search, Display, Social & more.</p>
+      
+      <div class="mt-6">
+        <img src="./google-partner-seeklogo.png" alt="Google Premier Partner Logo" class="w-32">
+      </div>
+    </div>
+
+    <div>
+      <h5 class="font-semibold text-white mb-4">Quick Links</h5>
+      <ul class="space-y-2 text-sm">
+        <li><a href="index.html" class="text-gray-400 hover:text-white">Home</a></li>
+        </ul>
+    </div>
+    <div>
+      <h5 class="font-semibold text-white mb-4">Services</h5>
+      <ul class="space-y-2 text-sm">
+        <li><a href="search-ads.html" class="text-gray-400 hover:text-white">Search Ads</a></li>
+         </ul>
+    </div>
+    <div>
+      <h5 class="font-semibold text-white mb-4">Contact Us</h5>
+      <ul class="space-y-3 text-sm">
+        <li class="flex items-center"><svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg><a href="mailto:marketing@firstads.org" class="text-gray-400 hover:text-white">marketing@firstads.org</a></li>
+        <li class="flex items-center"><svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg><a href="tel:+971506061662" class="text-gray-400 hover:text-white">+971 50 606 1662</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-gray-700 py-4 text-center text-sm text-gray-500">
+    © 2025 FirstAds. All rights reserved.
+  </div>
+</footer>
+
+  <script>
+    // Mobile menu toggle
+    document.getElementById('menu-btn').addEventListener('click', () => {
+      document.getElementById('nav-menu').classList.toggle('hidden');
+    });
+  </script>
+
+</body>
+</html>
