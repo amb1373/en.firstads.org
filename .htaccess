@@ -1,3 +1,8 @@
- # Serve custom error pages
+# Serve custom error pages
 ErrorDocument 404 /404.html
 ErrorDocument 502 /502.html
+
+# Permanent 301 redirects for renamed service URLs
+Redirect 301 /linkdin.html /linkedin-ads.html
+Redirect 301 /nasb-app.html /app-install-ads.html
+Redirect 301 /realstate.html /real-estate-ads.html
